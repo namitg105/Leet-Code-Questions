@@ -8,7 +8,7 @@
 // //             for (int j = i; j < len; j++) {
 // //                 st.insert(s[j]);
 // //                 if(st.size()==3){
-// //                   noOfSubstrs=noOfSubstrs+1+(len-i-(j-i+1));
+// //                   noOfSubstrs=noOfSubstrs + len-j;
 // //                   cout<<"\nChar: "<<s[i]<<"COunt of
 // //                   substr:"<<1+(len-i-(j-i+1)); break;
 // //                 }
